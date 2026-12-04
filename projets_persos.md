@@ -40,9 +40,9 @@ Initialement, NFTera était ma proposition de Projet de fin d'études en MSc Epi
 
 ILes intégrations sont directement utilisables dans Home Assistant à partir de la version 2024.1.0. Les mises à jour sont ensuite gérées par l'application en fonction des releases mises en ligne sur les repos.
 
-👉 <a href="(https://github.com/Paype67210/ha-barr-energies)">Consulter le dépôt GitHub (Accès Barr Energies)</a>
+👉 <a href="https://github.com/Paype67210/ha-barr-energies">Consulter le dépôt GitHub (Accès Barr Energies)</a>
 
-👉 <a href="(https://github.com/Paype67210/ha-suez-toutsurmoneau)">Consulter le dépôt GitHub (Accès Tout sur mon Eau)</a>
+👉 <a href="https://github.com/Paype67210/ha-suez-toutsurmoneau">Consulter le dépôt GitHub (Accès Tout sur mon Eau)</a>
 
 ---
 
